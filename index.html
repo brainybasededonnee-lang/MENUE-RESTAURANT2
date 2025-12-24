@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RESTAURAN CAHE - Menu</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* MENU CONTAINER */
+.menu-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* MENU CARD */
+.menu-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+}
+
+/* IMAGE FORMAT VERTICAL */
+.menu-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4; /* FORMAT VERTICAL */
+  height: auto;
+  object-fit: cover;
+}
+
+/* CARD CONTENT */
+.menu-content {
+  padding: 20px;
+}
+
+.menu-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.menu-content p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2c5364;
+}
+
+/* FOOTER */
+footer {
+  background: #0f2027;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE TEXT */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>RESTAURAN CAHE</h1>
+  <p>Saveurs authentiques • Qualité • Excellence</p>
+</header>
+
+<section class="menu-container">
+
+  <div class="menu-card">
+    <img src="source/image1.jpg" alt="Plat 1">
+    <div class="menu-content">
+      <h3>Poulet Braisé</h3>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 RESTAURAN CAHE — Tous droits réservés
+</footer>
+
+</body>
+</html>
